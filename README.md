@@ -15,3 +15,27 @@ When the timer finishes, both players return to the studio to upload their artwo
 - `.github/workflows/` — Automated Android APK build & direct **GitHub Releases** publishing (no `.zip` wrapper).
 
 See [`docs/SPEC.md`](docs/SPEC.md) for the complete architecture, protocol, and milestone specification.
+
+## Backend (Milestone 1)
+
+```bash
+cd backend
+npm install
+DATA_DIR=../data npm run dev
+```
+
+Smoke test:
+
+```bash
+cd backend
+npm run smoke
+```
+
+Docker (from the repo root):
+
+```bash
+docker compose up -d --build
+curl http://127.0.0.1:3000/health
+```
+
+SQLite and uploads persist in `./data`. See [`backend/README.md`](backend/README.md) for the HTTP and WebSocket protocol.

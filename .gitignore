@@ -1,0 +1,25 @@
+node_modules/
+dist/
+*.log
+.env
+.env.*
+!.env.example
+
+# Runtime persistence (SQLite + uploads)
+data/*
+!data/.gitkeep
+!data/uploads/
+data/uploads/*
+!data/uploads/.gitkeep
+
+# Client / Android build artifacts
+client/dist/
+client/android/.gradle/
+client/android/app/build/
+client/android/build/
+client/android/local.properties
+client/android/captures/
+*.apk
+*.aab
+*.keystore
+!debug.keystore
