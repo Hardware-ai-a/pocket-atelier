@@ -39,3 +39,13 @@ curl http://127.0.0.1:3000/health
 ```
 
 SQLite and uploads persist in `./data`. See [`backend/README.md`](backend/README.md) for the HTTP and WebSocket protocol.
+
+## Android client (Milestone 2)
+
+```bash
+cd client
+npm install
+npm run dev
+```
+
+See [`client/README.md`](client/README.md) for the debug APK build and GitHub Releases signing notes.
