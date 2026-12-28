@@ -1,0 +1,17 @@
+{
+  "appId": "art.pocketatelier.app",
+  "appName": "Pocket Atelier",
+  "webDir": "dist",
+  "android": {
+    "allowMixedContent": true
+  },
+  "server": {
+    "androidScheme": "https"
+  },
+  "plugins": {
+    "LocalNotifications": {
+      "smallIcon": "ic_stat_atelier",
+      "iconColor": "#E8B86D"
+    }
+  }
+}
